@@ -18,7 +18,7 @@ One of the three, Resource Sets, uses keys that exist in Windows but has no Micr
 2. **One tweak at a time.** With five changes at once you cannot tell which one helped or broke something.
 3. **Capture before and after.** Same scene, same length, at least 3 runs each. [How to benchmark a tweak](https://alchemytweaks.com/guides/benchmark-a-tweak).
 4. **Check that it was written.** `.bat` files print `[OK]` or `[FAIL]` for every value. For `.reg` files, drop the file on `Check a reg file.bat` in this folder. It only reads.
-5. **If you see no gain, undo it.** The page of each tweak says how.
+5. **If you see no gain, undo it.** The page of each tweak names the file that takes it back.
 
 > [!WARNING]
 > Use a test machine or a second Windows installation if you can. You apply these files at your own risk.

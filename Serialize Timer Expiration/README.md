@@ -31,10 +31,10 @@ Described in *Windows Internals*, 7th edition, Part 2, published by Microsoft Pr
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `SerializeTimerExpiration (Value 1).reg`. Double-click it and accept the prompt.
+2. **Apply:** `SerializeTimerExpiration 1.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `SerializeTimerExpiration (Default).reg`. Double-click it, then restart.
+5. **Undo:** `SerializeTimerExpiration default.reg`. Double-click it, then restart.
 
 ## Risk
 
@@ -42,4 +42,4 @@ Restart needed.
 
 ---
 
-[Back to the list](../readme.MD)
+[Back to the list](../README.md)
