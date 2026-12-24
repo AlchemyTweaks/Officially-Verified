@@ -1,9 +1,7 @@
 Windows Registry Editor Version 5.00
 
-:: Founded by Kizzimo
-:: Registry made and modified by Alchemy Tweaks
-
-[HKEY_LOCAL_MACHINE\SYSTEM\ResourcePolicyStore\ResourceSets\PolicySets]
+; Found by Kizzimo
+; Registry file made by Alchemy Tweaks
 
 [HKEY_LOCAL_MACHINE\SYSTEM\ResourcePolicyStore\ResourceSets\PolicySets\ApplicationService]
 "CPU"="UnmanagedAboveNormal"
@@ -804,6 +802,3 @@ Windows Registry Editor Version 5.00
 "Importance"="Critical"
 "IO"="NoCap"
 "Memory"="NoCap"
-
-
-
